@@ -1,10 +1,13 @@
+import logo from '../assets/Rectangle.svg'
+
 function Footer() {
   return (
-    <footer className="border-t border-slate-200 bg-slate-950 text-slate-300">
-      <div className="mx-auto max-w-6xl px-6 py-8">
-        <p className="font-semibold text-white">Nawah Software Development</p>
-        <p className="mt-2 text-sm">Frontend and backend solutions built by our team of three developers.</p>
-        <p className="mt-6 text-xs text-slate-400">© {new Date().getFullYear()} Nawah. All rights reserved.</p>
+    <footer className="bg-background-500">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-6 sm:flex-row">
+        <img src={logo} alt="Nawah Soft" className="h-10" />
+        <p className="text-xs text-text-500">
+          © {new Date().getFullYear()} Nawah Soft
+        </p>
       </div>
     </footer>
   )

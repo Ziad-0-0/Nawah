@@ -1,17 +1,17 @@
 import Button from './Button'
-
 function CTA() {
-  return (
-    <section className="border-t border-slate-200 py-10">
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 text-center sm:flex-row sm:text-left">
-        <div>
-          <h2 className="text-xl font-semibold text-slate-950">Let&apos;s build something together</h2>
-          <p className="mt-1 text-sm text-slate-600">This shared call-to-action is ready for future content.</p>
-        </div>
-        <Button type="button">Get in touch</Button>
-      </div>
-    </section>
-  )
+    return (
+        <section className='bg-primary-700 px-6 py-14 text-center md:py-20'>
+            <div className='mx-auto max-w-2xl'>
+                <h2 className='text-[28px] font-bold text-white md:text-[40px]'>Let&apos;s Start your Project</h2>
+                <p className='mt-3 text-sm text-white md:text-base'>Tell Us What you need and We will reply the same day</p>
+                <Button to='/contact' className='mt-8 inline-block rounded-full bg-accent-500 px-6 py-2 text-sm font-semibold text-primary-700'>
+                    Start a project
+                </Button>
+            </div>
+        </section>
+
+    )
 }
 
 export default CTA
